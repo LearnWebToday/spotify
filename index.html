@@ -19,6 +19,17 @@
     <div class="container">
         <div class="songlist">
             <h1>Best of NCS - No Copyright Sounds</h1>
+              <div class="filters">
+                <div class="searchBox">
+                    <input type="text" id="searchInput" placeholder="Search for songs...">
+                </div>
+                <div class="categoryButtons">
+                    <button class="catBtn" data-category="All">All</button>
+                    <button class="catBtn" data-category="Electronic">Electronic</button>
+                    <button class="catBtn" data-category="Bollywood">Bollywood</button>
+                    <button class="catBtn" data-category="Folk">Folk</button>
+                </div>
+            </div>
             <div class="songItemContainer">
                 <div class="songItem">
                     <img src="./covers/10.jpg" alt="10" >
@@ -89,6 +100,10 @@
             <img src="./playing.gif"  width="42px" alt="" id="gif"> <span id="masterSongName">warriyo-Mortals</span>
              
         </div>
+          <div class="volumeControl">
+             <i class="fa-solid fa-volume-low"></i>
+             <input type="range" name="volume" id="volumeSlider" min="0" max="100" value="100">
+             </div>
     </div>
 
 

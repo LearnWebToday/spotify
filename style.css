@@ -125,3 +125,49 @@ nav ul li{
     transition: opacity 0.4s ease-in;
 }
 
+.volumeControl {
+    position: absolute;
+    right: 10vw; 
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+#volumeSlider {
+    width: 100px;
+    cursor: pointer;
+}
+.filters {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 50%;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+}
+
+.categoryButtons button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border-radius: 20px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.categoryButtons button:hover, .categoryButtons button.active {
+    background-color: white;
+    color: black;
+}
+
+
